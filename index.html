@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jason Duval</title>
+    <link rel="stylesheet" href="./estilo/estilo.css">
+</head>
+<body>
+    <!--Cabecera con nombre, frase e imagen-->
+    <header id="inicio">
+        <div class="cabecera-contenido">
+            <img src="./imagenes/jason.jpg" alt="Logotipo personal">
+            <div>
+                <h1>Jason Duval</h1>
+                <p>Cogito ergo sum</p>
+            </div>
+        </div>
+        <!--Navegador interno con enlaces internos mediante id-->
+        <nav>
+            <a href="#Biografia">Sobre mí</a>
+            <a href="#proyectos">Proyectos y Aficiones</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <!--Hablar de su vida y contar  quién es -->
+    <main>
+        <section id="Biografia">
+            <h2>¿Quién soy?</h2>
+            <div class="sobre-mi-texto">
+                    <p>
+                        Soy Jason Duval, exmilitar  de Leonida en el primer batallón.
+                        Estuve durante varias años hasta que ascendí a sargento primero, siendo este mi último rango obtenido debido a que tuve una pelea interna y tuve que dejar el ejército.
+                        Nací en Estados Unidos, aunque me mudé a Puerto Rico durante una temporada, dónde aprendí español y conocí a mi actual pareja.
+                        Posteriormente, me mudé a Los Santos, liberty city para ahora vivir en Leonida otra vez. 
+                    </p>
+                </div>
+             </section>
+         <hr>
+
+        <!--Proyectos y aficiones-->
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <p class="intro-seccion">Trabajos realizados</p>
+
+            <div class="galeria">
+                <!-- Tarjeta 1 -->
+                <article class="tarjeta">
+                    <span class="etiqueta">Ejército</span>
+                    <figure>
+                        <img src="./imagenes/ejercito.jpg" alt="Imágen de Jason en el ejército">
+                        <figcaption>En la naval, aire y tierra</figcaption>
+                    </figure>
+                    <p>En esta imágen se observa a Jason durante su formamento militar</p>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="tarjeta">
+                    <span class="etiqueta">Deportista de Élite</span>
+                    <figure>
+                        <img src="./imagenes/carrera.jpg" alt="Imágen de Jason tras ganar el oro olímpico">
+                    </figure>
+                    <h3>Deportista de Élite</h3>
+                    <p>Ganando y practicando infinidad de deportes destacando ser campeón del mundo de padel y ganar un oro olímpico en 100 metros lisos, en esta imágen fue tomada después de ser oro olímpico</p>
+                </article>
+            </div>
+        </section>
+       <!--Linea para separar secciones-->
+        <hr>
+         <!--HAbilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="habilidades-contenedor">
+                <!-- Lista de habilidades -->
+                <div class="bloque-habilidad">
+                   
+
+<ul>
+    <li>
+        <strong>Adquiridas en el ejército</strong>
+        <ul>
+            <li>Manejo de armas</li>
+            <li>Lógica en huidas y emboscadas</li>
+            <li>
+                Utilización de paracaídas
+                <ul>
+                    <li>Más de 5 años en el ejército de aire</li>
+                    <li>Misiones con la OTAN en la base de Alcantarilla de la BRIPAC</li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <strong>Adquiridas civilmente</strong>
+        <ul>
+            <li>Saber tocar el piano</li>
+            <li>
+                Tener un nivel alto en diferentes idiomas
+                <ul>
+                    <li>Español</li>
+                    <li>Inglés</li>
+                    <li>Japonés</li>
+                    <li>Italiano</li>
+                </ul>
+            </li>
+            <li>Conducción de vehículos especiales</li>
+        </ul>
+    </li>
+</ul>
+</div>
+
+                <!--Tabla de Logros obtenidos-->
+                <div class="logros">
+                    <h3>Logros alcanzados</h3>
+                    <table class="logro">
+                     <caption>Logros</caption>
+                     <tr>
+                        
+                            <th>Ámbito</th>
+                            <td>Atletismo</td>
+                            <td>Padel</td>
+                        </tr>
+                        <tr>
+                            <th>Trofeo</th>
+                            <td>oro olímpico</td>
+                            <td>Campeón del mundo</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+                 <hr>
+
+        <!-- Contacto y fin de la web-->
+        <section id="contacto">
+            <h2>Contacto y Redes Sociales</h2>
+            <p class="formulario">Rellena el formulario para ponerte en contacto conmigo</p>
+
+            <div class="contacto-contenedor">
+                <!-- Formulario que pide información de la persona que le contacta -->
+                <form action="#" method="post" class="formulario_contacto">
+                    <fieldset>
+                        <legend>Formulario de contacto</legend>
+
+                        <div class="grupo-campo">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre">
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="correo">Correo electrónico:</label>
+                            <input type="email" id="correo" name="correo">
+                        </div>
+
+                        <div class="grupo-campo">
+                            <label for="perfil">Tipo de Persona que me quiere contactar:</label>
+                            <select id="perfil" name="perfil">
+                                <option value="elegir" selected>Elegir</option>
+                                <option value="estudiante">Amigo</option>
+                                <option value="profesor">Policía</option>
+                                <option value="empresa">Para un trabajo</option>
+                                <option value="otro">otro</option>
+                            </select>
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea>
+                        </div>
+
+                        <div class="botones-form">
+                            <button type="submit" class="btn-enviar">Enviar mensaje</button>
+                            <button type="reset" class="btn-limpiar">Borrar datos</button>
+                        </div>
+                    </fieldset>
+                </form>
+
+                <!-- footer y aside con contactos y redes -->
+                <aside class="redes">
+                    <h3>Mis Redes y Enlaces</h3>
+                    <p>Puedes seguir mis avances y proyectos en las siguientes plataformas:</p>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                        <li><a href="https://www.Facebook.com" target="_blank">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com" target="_blank">Tiktok</a></li>
+                    </ul>
+                    <blockquote>
+                        <cite>"Hice lo que debía y eso me ha hecho ser como soy hoy en día"</cite>
+                    </blockquote>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p><small>Jason Duval</small></p>
+        <p><a href="#inicio">Volver arriba</a></p>
+    </footer>
+
+</body>
+</html>
